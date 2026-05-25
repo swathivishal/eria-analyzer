@@ -1,0 +1,30 @@
+# Python standard ignored files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtimes & Caches
+.ipynb_checkpoints
+.pytest_cache/
+.vscode/
+.idea/
+
+# Streamlit logs and configurations
+.streamlit/
+*.log
+
+# Environments and dependencies
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.local
+
+# Project data logs
+data/*
+temp/*
+output/*
+!data/.gitkeep
+!temp/.gitkeep
+!output/.gitkeep
